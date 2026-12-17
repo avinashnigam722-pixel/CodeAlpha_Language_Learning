@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaLearn - Language Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 LinguaLearn</h1>
+        <p>Learn English Every Day!</p>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h2>Welcome, Learner! 👋</h2>
+            <p>Improve your English vocabulary with fun lessons.</p>
+        </section>
+
+        <section class="progress">
+            <h3>Your Learning Progress</h3>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+            <p id="progressText">0% Completed</p>
+        </section>
+
+        <section class="word-card">
+            <p class="tag">DAILY VOCABULARY</p>
+            <h2 id="word">Beautiful</h2>
+            <p id="meaning">सुंदर</p>
+            <p id="example">She has a beautiful smile.</p>
+
+            <div class="buttons">
+                <button onclick="speakWord()">🔊 Listen</button>
+                <button onclick="nextWord()">Next Word ➜</button>
+            </div>
+        </section>
+
+        <section class="quiz">
+            <h2>📝 Quick Quiz</h2>
+            <p id="question">What is the meaning of "Happy"?</p>
+            <div id="options" class="options"></div>
+            <p id="feedback"></p>
+            <button onclick="nextQuestion()">Next Question ➜</button>
+            <h3 id="score">Score: 0</h3>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for Language Learners</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
